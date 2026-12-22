@@ -32,7 +32,7 @@ My part was the data build, the models and the figures. **[Read the case study](
 | [Domain adaptive sentiment analysis](https://github.com/TDP-2026-Repository/TECHNOLOGY-DESIGN-PROJECT) | As the team's data engineer I built one preprocessing pipeline and fixed train, validation and test splits across GoEmotions and the Financial PhraseBank, so no modelling notebook could leak data into its own evaluation. | Python, pandas, Hugging Face |
 | [OSHC When It Matters](https://github.com/Bikram2051/oshc-when-it-matters) | A learning prototype that helps international students understand their Overseas Student Health Cover. Every chat answer passes an input review, a grounded draft and an output audit. I wrote the bill explainer's extraction, the benefit arithmetic (tests first), the question classifier and the evaluation code. Industry partner: Medibank. | Python, Streamlit, pytest |
 | [Australian beach and water locations](https://github.com/Bikram2051/Bikram2051-COS60008-Assignment) | Open data on beach amenities and regional climate, cleaned and analysed in a notebook that can be rerun end to end. | Python, pandas, Jupyter |
-| [EchoSphere](https://github.com/Bikram2051/university-web-app-php-java) | A full-stack PHP and MySQL store with server-side validation and an order dashboard. | PHP, MySQL |
+| [EchoSphere](https://echosphere-7i5.pages.dev/) | A full-stack PHP and MySQL store with server-side validation and an order dashboard. | PHP, MySQL |
 
 Dashboards are on [Tableau Public](https://public.tableau.com/app/profile/bikram.bhattarai/vizzes). The [portfolio](https://bikrambhattarai.com/projects/) has the full write-ups.
 
